@@ -1,0 +1,971 @@
+# Emulator Field Manual: all guides
+
+# MuMuPlayer guide: an Android emulator for PC and Mac
+
+URL: https://mumu-app.github.io/index.html
+Updated: 2026-12-03
+
+MuMuPlayer runs Android games and apps on a Windows PC or an Apple silicon Mac. This manual covers what it does, what it costs, which machines can run it and how to fix it, based on the vendor's own pages.
+
+## Key facts
+
+- Type: Android emulator for desktop
+- Android versions: 15 and 12, side by side
+- Windows price: Free basic use
+- Mac price: 7 day trial, then membership
+- Mac hardware: Apple silicon only
+- Vendor: NetEase, Inc.
+- Checked: 2026-12-03
+
+MuMuPlayer is an Android emulator from NetEase that runs mobile games and apps on Windows, Windows on ARM and Apple silicon Macs. Basic use on Windows is free, while the Mac version has a 7 day trial and then needs a paid membership. It is built on Android 15 and can run Android 12 devices next to Android 15 ones.
+
+## What the emulator does
+
+MuMuPlayer, often typed as MuMu Player, opens a virtual Android device in a desktop window. A phone game can then be played with a keyboard, a mouse, a mainstream joystick or a Mac touchpad. The home page says the engine is integrated with Android 15 and that Android 15 and Android 12 devices can run at the same time, with no stated limit on the number of instances.
+Games come from the store inside the emulator, and files in apk, apks and xapk format can be installed by hand. That second route matters when a title is missing from the store or is not offered in your region.
+Start with the [PC and Mac requirements](system-requirements.html) if your computer is old, with the [membership prices](pricing.html) if you are weighing a paid plan, or with the [build chooser on the download page](download.html) if you only need the right installer.
+
+## Versions at a glance
+
+The vendor lists three desktop builds and two mobile apps. They do not share one set of terms, so check the row that matches your machine.
+| Version | Needs | Terms |
+|---|---|---|
+| Windows | Windows 8 or later on the download page, Windows 7 or above on the home page | Basic use is free, paid membership is optional |
+| Windows ARM | A Windows on ARM computer | Listed with a Beta label next to it, separate terms not published |
+| macOS | Apple silicon Mac | 7 day trial on an untried Mac, then membership |
+| Android and iOS | A phone, through a QR code or the Android APK | The terms of use ask for a membership to use the mobile app |
+The last row and the free status of Windows come from the terms of use and the membership page as web search returned them. The requirements come from the home and download pages, read in full. Mac owners have the most to check before installing, and the [Mac version guide](mac.html) collects it in one place.
+
+## Pages in this manual
+
+- Review: A score, the strong points and the limits, judged from published documentation.
+- Pricing: Free use on Windows, the three membership periods, renewal and refunds.
+- Download: Which build to choose, current version, licence terms and install steps.
+- System requirements: Processor, memory, graphics, disk space and the places where vendor pages disagree.
+- Mac version: Apple silicon, trial, gestures, developer tools and storage trouble.
+- How to use it: Apps, key schemes, frame rate, shared folder and several devices.
+- Fix startup problems: VT, Hyper-V, freezes at 99% and install error codes.
+- Versus BlueStacks: Android versions, Mac support, memory and the cost of removing ads.
+- Alternatives: Six other ways to run Android games on a desktop.
+
+## Vendor claims to read with care
+
+Several numbers on the home page are marketing figures without a published method, and a few contradict each other. The [scored review](review.html) explains how that affects the verdict.
+- Frame rate: up to 480 FPS in the feature list, a maximum of 240 FPS in the tutorial on the same page.
+- Catalogue: over 2.3 million games and apps in one place, 2.2 million games in another.
+- Speed: launch in 3 seconds, 30% faster loading and 25% higher average FPS, with no test conditions given.
+- Oldest Windows: version 7 in the recommended configuration, version 8 on the download page.
+
+## If it does not start
+
+Most documented startup trouble on Windows comes back to virtualization. The recommended configuration asks for a processor that supports VT with the option enabled, and the help center has a guide for nine motherboard and PC brands. The [startup repair steps](fix-startup.html) put the checks in order, from the diagnostics screen to the BIOS.
+
+> Free on Windows, paid on Mac after a week.
+Check VT first, then install.
+
+
+## FAQ
+
+**Is MuMuPlayer free?**
+
+Basic use on Windows is free according to the vendor's membership page, as read through web search on 3 December 2026. The Mac version offers a 7 day trial on a Mac that has not used it before and then asks for a paid membership.
+
+**Who makes it?**
+
+The site footer names NetEase, Inc. as the copyright holder. The privacy policy, read through web search, names Hong Kong NetEase Interactive Entertainment Limited as the data controller.
+
+**Which Android version does it use?**
+
+The home page says it is integrated with Android 15 and can run Android 15 and Android 12 devices at the same time. Older help articles mention earlier engines, so follow the newer pages when they differ.
+
+**Does it run on an Intel Mac?**
+
+No. The download page says the macOS build requires an Apple silicon Mac. No Intel build is listed there.
+
+**Is MuMu Player 12 a different program?**
+
+It is a name used in older help articles for the Windows emulator. The current site uses one name for the Windows and Mac versions, although MuMuPlayer Pro still appears in the Mac gestures tutorial.
+
+## Sources
+
+- [MuMuPlayer home page: features, recommended configuration and tutorials](https://www.mumuplayer.com/)
+- [MuMuPlayer help center: Windows and macOS topics](https://www.mumuplayer.com/help/)
+- [MuMuPlayer help: how to enable VT](https://www.mumuplayer.com/help/win/enable-vt.html)
+
+
+---
+
+# MuMuPlayer download: choose the right build and install it
+
+URL: https://mumu-app.github.io/download.html
+Updated: 2026-12-03
+
+The MuMuPlayer download comes in three desktop builds: Windows, Windows ARM and macOS. This page shows which one fits your computer, what it needs and what happens after you install it.
+
+## Key facts
+
+- Windows build: Windows 8 or later
+- macOS build: Apple silicon Mac
+- ARM build: Windows on ARM, Beta label
+- Windows version: V6.8.16, 16 November 2026
+- Mac version: V1.10.4, 26 November 2026
+- Installer size: Not published
+- Checked: 2026-12-03
+
+Take the Windows build on an Intel or AMD PC with Windows 8 or later, the Windows ARM build on an ARM laptop, and the macOS build on an Apple silicon Mac. Basic use on Windows is free, while the Mac build starts a 7 day trial once you log in. The vendor does not publish the installer size.
+
+## Which MuMuPlayer download to choose
+
+The official download page offers every build without a product key. Choose by processor first and by Windows version second.
+| Your computer | Build to take | Stated requirement |
+|---|---|---|
+| Intel or AMD PC | Windows | Windows 8 or later |
+| ARM laptop or tablet | Windows ARM | Support for Windows ARM, no version given |
+| Mac with an M series chip | macOS | Apple silicon Mac |
+| Mac with an Intel chip | None | No Intel build is listed |
+| Phone or tablet | Android or iOS app | QR code, or an APK file for Android |
+The word Beta appears beside the Windows ARM entry in the vendor's listing. A Windows 7 owner should know that the home page still names Windows 7 in its configuration while the download page starts at Windows 8. The [full hardware list](system-requirements.html) covers memory, graphics and disk space.
+
+## Current version
+
+The download page promises the latest version but prints no version number. The Windows release notes, read through web search on 3 December 2026, show V6.8.16 dated 16 November 2026 at the top. That release changed the region and time zone of a new Android device so that they match the computer on first launch.
+The Mac notes, read the same way, show V1.10.4 dated 26 November 2026. A mobile copy of the Windows notes shows a different number and date, so treat the version inside the installed app as final.
+
+## Trial and licence terms
+
+- Windows: basic features are marked as available to free users, with ads and some extras tied to membership.
+- Mac: the trial lasts 7 days, works only on a Mac that has not used it before and begins after you log in.
+- Mac after the trial: a paid membership, bought from the Mac menu bar or from Personal Center.
+- Renewal: the terms of use say membership renews automatically unless it is cancelled in time.
+Amounts, renewal and refunds are on the [membership price page](pricing.html). The Windows and renewal points above were read through web search, while the Mac trial wording comes from the home page itself.
+
+## Install it in five steps
+
+1. Make space: Free at least 2 GB on the installation disk and 1.5 GB on the system disk of a Windows PC. On a Mac, check System Settings, General, Storage.
+2. Get the matching build: Use the button on this page to reach the official site, open its Download page and choose Windows, Windows ARM or macOS.
+3. Run the installer: On Windows, double click the downloaded file, choose to install and wait for the emulator to open. On a Mac, open the .dmg file, accept the user agreement and privacy policy, then double click the program icon.
+4. Sign in on a Mac: Open the program from Applications or Launchpad, then register or log in. Logging in is what activates the 7 day trial.
+5. Check VT on Windows: Open Main Menu in the upper right corner of the emulator and choose Device Diagnostics to see whether virtualization is supported.
+If the installer stops with a number or the device never loads, go to [startup errors and their fixes](fix-startup.html). If it opens normally, the [first settings to change](how-to-use.html) take a few minutes.
+
+## Why to use the official site only
+
+The emulator installs a driver, and the vendor's help pages describe security software blocking it. Their advice is to restore quarantined files only when they come from the official install folder. That advice depends on having the genuine installer, so a modified copy from a file archive defeats it. The vendor does not publish an independent scan result on the pages read for this manual.
+
+
+## FAQ
+
+**How big is the MuMuPlayer installer?**
+
+The vendor does not publish the installer size on its download page. For installation it recommends 2 GB or more on the installation disk and 1.5 GB or more on the system disk in Windows.
+
+**What is the latest version?**
+
+The Windows release notes showed V6.8.16 dated 16 November 2026, and the Mac notes showed V1.10.4 dated 26 November 2026. Both were read through web search on 3 December 2026, and the download page itself prints no number.
+
+**Do I need an account?**
+
+The Mac version asks you to log in to activate its 7 day trial. The pages read for this manual do not state that a Windows user must create an account for basic use.
+
+**Can I install it on Windows 7?**
+
+The vendor gives two answers. The home page configuration says Windows 7 or above, while the download page says Windows 8 or later, so Windows 7 support should not be relied on.
+
+**Is there an offline installer?**
+
+The download page does not mention one. It shows a single download button for each desktop build.
+
+## Sources
+
+- [MuMuPlayer home page: builds, disk space and Mac trial](https://www.mumuplayer.com/)
+- [MuMuPlayer help: how to enable VT and open Device Diagnostics](https://www.mumuplayer.com/help/win/enable-vt.html)
+- [MuMuPlayer help: insufficient disk space on a Mac](https://www.mumuplayer.com/help/mac/solve-insufficient-disk-space.html)
+
+
+---
+
+# MuMuPlayer review: modern Android, mixed documentation
+
+URL: https://mumu-app.github.io/review.html
+Updated: 2026-12-03
+
+This MuMuPlayer review judges the emulator from what its maker publishes: features, limits, hardware needs and terms. It contains no lab tests, and the score reflects documentation and value.
+
+## Key facts
+
+- Score: 7.4 / 10
+- Best for: Windows players who want Android 15
+- Windows: Free basic use
+- Mac: Paid after 7 days
+- Highest FPS setting: 240 in the tutorial
+- Basis: Published documents, no tests
+- Checked: 2026-12-03
+
+MuMuPlayer scores 7.4 out of 10. It offers Android 15 and Android 12 side by side, a frame rate setting up to 240 and free basic use on Windows. It loses points for a paid Mac version, conflicting numbers on its own pages and strict refund terms.
+
+## Verdict (7.4/10)
+
+On a Windows PC with virtualization enabled, the free tier is enough to find out whether your game runs well, so there is little reason not to try it. On a Mac the decision is about money: the trial is a week long, and a membership follows.
+The documentation is wide but uneven. Expect to find the same question answered differently on two pages.
+
+## Android version and compatibility
+
+The strongest argument in this MuMuPlayer review is the Android base. The home page describes integration with Android 15, and lets you run Android 15 and Android 12 devices at once. That covers newer titles and older ones that behave better on the previous system.
+There are limits. The upgrade guide, read through web search, says Android 15 devices do not support 32 bit ARM apps or Magisk. An older game that depends on 32 bit code therefore belongs on an Android 12 device, which is why the same guide recommends keeping the original device when you upgrade.
+
+## Frame rate and performance
+
+The feature list promises up to 480 FPS and 4K picture. The tutorial further down the same page caps the setting at 240 FPS and says it uses frame interpolation. Interpolation draws extra frames between the ones the game produces, so a high number there is not the same as the game running faster.
+The vendor also claims a 3 second launch, 30% faster loading and 25% higher average FPS. No hardware, rival or method is named next to those figures, so they carry no weight in this score.
+
+## Features worth knowing
+
+- Key schemes: F12 shows or hides the keyboard and mouse scheme, and a keyboard icon opens the editor.
+- Several devices: The vendor sets no instance limit, so memory and processor cores decide how many you can open.
+- Shared folder: The folder path can be changed, which helps when the system disk is small.
+- Developer tools on Mac: Command line management, ADB connection and network switches from version 1.5.4.
+
+## Cost and terms
+
+Windows users can stay on the free tier. According to the membership page as returned by web search, paying removes ads and opens extras such as Remote Control, Game Booster and Game Translation. Mac users need a membership after the trial. The [breakdown of plans and refunds](pricing.html) covers renewal, which is automatic.
+
+## Pros and cons
+
+Pros:
+- Android 15 with Android 12 available beside it
+- Free basic use on Windows
+- Separate builds for Windows ARM and Apple silicon
+- apk, apks and xapk files can be installed by hand
+- Help center covers Windows and macOS separately
+Cons:
+- Mac version is paid after 7 days and excludes Intel
+- 480 and 240 FPS claims conflict
+- Two different minimum Windows versions are published
+- Purchases are generally final outside certain regions
+- Hyper-V and core isolation conflict with it on Windows
+
+## Is it safe?
+
+It comes from a large publisher, NetEase, with a privacy policy and terms on the site. The pages read for this review contain no independent security scan. Help articles do say that security software may block its driver, and that Hyper-V, virtual machine features and memory integrity may have to be switched off. Those are Windows protections, so changing them is a trade that each user should weigh.
+
+## Who should pick it
+
+- Windows players with a quad core processor and VT: yes, start free.
+- Apple silicon owners: try the week, then compare with a free rival in the [BlueStacks comparison](vs-bluestacks.html).
+- Owners of old PCs: read the [minimum hardware page](system-requirements.html) before anything else.
+- Anyone who needs Hyper-V for work: look at [other emulators](alternatives.html) first.
+If you fit the first group, the [build and install instructions](download.html) are the next stop.
+
+## FAQ
+
+**Is MuMuPlayer any good?**
+
+On paper it is a strong free choice for Windows because of Android 15 support and a high frame rate setting. This site gives it 7.4 out of 10, based on documentation and terms and not on tests.
+
+**Is it a virus?**
+
+Nothing on the vendor pages read here suggests that, and its help center says security software may flag or block the emulator driver. No independent scan was found, so use the official installer and scan the file yourself if you are unsure.
+
+**Does it show ads?**
+
+The membership page says an active plan removes ads on supported platforms, which implies that free use can include them. The pages read do not say how many ads appear or where.
+
+**Will it run a 32 bit game?**
+
+Not on an Android 15 device if the app is ARM32 only, according to the upgrade guide. Keep an Android 12 device for such titles.
+
+**Is it worth paying for on Windows?**
+
+Only if you want no ads or a listed extra such as Remote Control, Game Booster or Game Translation. The membership table marks basic features as available to free users.
+
+## Sources
+
+- [MuMuPlayer home page: feature claims, FPS settings and configuration](https://www.mumuplayer.com/)
+- [MuMuPlayer help center: Windows and macOS topics](https://www.mumuplayer.com/help/)
+- [MuMuPlayer help: virtualization support and setup](https://www.mumuplayer.com/help/win/enable-vt.html)
+
+
+---
+
+# MuMuPlayer price: what is free, what is paid, how refunds work
+
+URL: https://mumu-app.github.io/pricing.html
+Updated: 2026-12-03
+
+The MuMuPlayer price depends on the computer. Basic use on Windows costs nothing, the Mac version is paid after a 7 day trial, and one membership is sold for 30, 90 or 365 days.
+
+## Key facts
+
+- Windows basic use: Free
+- Mac trial: 7 days, untried Macs only
+- 30 days: $10, standard $12
+- 90 days: $27, standard $36
+- 365 days: $72, standard $144
+- Renewal: Automatic
+- Checked: 2026-12-03
+
+MuMuPlayer is free for basic use on Windows and paid on Mac after a 7 day trial. The membership page lists $10 for 30 days, $27 for 90 days and $72 for 365 days as promotional prices. Membership renews automatically, and purchases are generally final except where regional law says otherwise.
+
+## MuMuPlayer price table
+
+These amounts come from the vendor's help article on membership benefits, read through web search on 3 December 2026. The article calls them promotional and says they may change after the promotion. The monthly column is simple division by the length of the plan.
+| Plan | Promotional price | Listed standard price | Per month |
+|---|---|---|---|
+| Windows basic use | $0 | $0 | $0 |
+| Monthly, 30 days | $10.00 | $12.00 | $10.00 |
+| Quarterly, 90 days | $27.00 | $36.00 | $9.00 |
+| Annual, 365 days | $72.00 | $144.00 | $6.00 |
+One caution: the search text did not show whether these amounts belong to VIP, to SVIP or to both. Confirm the tier and the total on the payment screen before you pay.
+
+## Free, VIP and SVIP
+
+The membership article describes two paid names. SVIP is designed for Mac users: it opens the macOS version and includes every Windows VIP benefit, so a Mac owner does not need a second plan for a PC.
+- Free: basic Windows features are marked as supported.
+- VIP benefits on Windows: no ads on supported platforms, Remote Control, Game Booster, Game Translation and member skins.
+- SVIP: use of the macOS version plus all Windows VIP benefits.
+- Devices: the terms allow up to five Windows computers and up to five Macs at the same time.
+The features and limits of the Apple build are described in the [guide for Mac users](mac.html).
+
+## The 7 day Mac trial
+
+The home page offers a 7 day free trial for untried Mac devices, activated by logging in to an account. After it ends you buy or renew from the Mac menu bar or from Personal Center on the main screen.
+The terms of use, read through web search, say that membership starts and the charge is made if a trial linked to it is not cancelled in time. Check what the trial screen says about payment details before you accept.
+
+## How to cancel
+
+1. Cancel before the current period ends, because renewal is automatic for a period of the same length.
+2. On Windows, look in your profile inside the program. On macOS, use the Premium purchase page.
+3. If you subscribed through the App Store, cancel in your Apple account subscription settings.
+4. Keep using the benefits until the paid period ends. No further period should be charged.
+5. Do not rely on deleting your account, because that does not stop billing.
+These points come from the membership FAQ, the terms and the privacy policy, all read through web search. Menu names may differ in your version.
+
+## Refund terms
+
+The terms say purchases are final, with no refund or credit for part of a period, unless the terms or local law provide one. Residents of the EEA, Switzerland and the United Kingdom can ask for a refund within 14 days of the first transaction, and the amount may be reduced for the time used. Korea has a similar rule with a possible 10% deduction after 7 days.
+Other vendor pages do not match. An older Mac agreement says no refunds at all, while a Mac purchase notice mentions asking customer service on Discord when a game is incompatible or banned. Ask support in writing before you pay if this matters to you.
+
+## Coupons and discounts
+
+The terms mention promotional codes for discounts and say they can expire, but no public code was found on the pages read. The Redeem Codes section of the vendor blog covers rewards inside mobile games, so those codes do not lower the membership price. The only visible discount is the gap between promotional and standard prices above. If that does not make the plan worth it, see the [list of free rivals](alternatives.html).
+
+## Which option makes sense
+
+- Windows player: stay free and pay only for a listed extra.
+- Mac player, unsure: use the trial, then take 30 days.
+- Mac player, every week: the annual plan costs half of its listed standard price.
+Read the [verdict and score](review.html) if you are still deciding, or open the [installer guide](download.html) to start with the free tier.
+
+## FAQ
+
+**Is MuMuPlayer free on PC?**
+
+Yes for basic use. The membership table marks the basic Windows features as available to free users, and a paid plan removes ads and adds extras.
+
+**How much does the Mac version cost?**
+
+The membership page lists $10 for 30 days, $27 for 90 days and $72 for 365 days as promotional prices. It also says the Mac version needs SVIP, but the text read did not tie each amount to a tier, so confirm on the payment screen.
+
+**Does the membership renew by itself?**
+
+Yes. The terms describe monthly, quarterly and annual periods that renew automatically until you cancel before the end of the current one.
+
+**Can I get my money back?**
+
+Usually not. Buyers in the EEA, Switzerland and the United Kingdom have a 14 day refund window, and Korea has its own rule. Elsewhere the terms call purchases final unless local law says otherwise.
+
+**Does deleting my account cancel the plan?**
+
+No. The privacy policy says an active membership must be cancelled separately, or charges can continue.
+
+**Is there a lifetime licence?**
+
+No lifetime plan was found on the vendor pages read for this manual. The longest period listed is 365 days.
+
+## Sources
+
+- [MuMuPlayer home page: Mac trial and where to renew](https://www.mumuplayer.com/)
+- [MuMuPlayer help center: membership, payment and trial topics](https://www.mumuplayer.com/help/)
+
+
+---
+
+# MuMuPlayer system requirements for Windows and Mac
+
+URL: https://mumu-app.github.io/system-requirements.html
+Updated: 2026-12-03
+
+The MuMuPlayer system requirements are modest for light games: a quad core processor with VT, 4 GB of memory and about 3.5 GB of free space. The vendor's pages disagree on the oldest Windows version.
+
+## Key facts
+
+- Processor: i5 7500 or above, 4 cores
+- Memory: 4 GB or more
+- Graphics: GTX 950 or above
+- Disk: 2 GB plus 1.5 GB on system disk
+- Virtualization: VT supported and enabled
+- Mac: Apple silicon
+- Checked: 2026-12-03
+
+The vendor's recommended Windows configuration is an i5 7500 or better with four cores and VT enabled, a GTX 950 or better, 4 GB of memory, and 2 GB plus 1.5 GB of free disk space. The download page asks for Windows 8 or later. A Mac must have an Apple silicon chip.
+
+## MuMuPlayer system requirements on Windows
+
+The home page titles this list recommended computer configurations, so it is a target more than a hard floor.
+| Part | Recommended by the vendor |
+|---|---|
+| Windows | Windows 7 or above with DirectX 11.0 or OpenGL 4.x |
+| Processor | i5 7500 or above, 4 cores or more, VT supported and enabled |
+| Graphics card | GTX 950 or above |
+| Memory | 4 GB or more |
+| Installation disk | 2 GB or more free |
+| System disk | 1.5 GB or more free |
+A help article on minimum requirements, read through web search, repeats the memory and disk figures. It adds that installation is not possible when the system only supports 32 bit and VT is off. It also recommends Intel processors and graphics because some AMD parts have shown compatibility problems.
+
+## Where the vendor's pages disagree
+
+- Windows version: the home page says Windows 7 or above, the download page says Windows 8 or later.
+- Processor: older help pages name a much weaker Core i3, while the current home page starts at i5 7500.
+- Minimum or recommended: similar numbers appear under both labels on different pages.
+Where two answers exist, plan for the stricter one. A PC that meets Windows 8, four cores and VT satisfies every page read for this manual.
+
+## VT is the requirement people miss
+
+VT is hardware virtualization, the processor feature that lets another operating system run in its own space. The vendor says enabling it makes the emulator more than 10 times faster, without giving a test. Open Main Menu, then Device Diagnostics, to see whether your PC supports it.
+If the diagnostics screen says Not supported, the help article says a motherboard upgrade is needed. If it is supported but off, follow the [VT instructions by motherboard brand](fix-startup.html).
+
+## Heavier games need more
+
+The minimum requirements article names graphics cards for single titles: a GTX 1050 with 2 GB for Tower of Fantasy and a GTX 950 for Sky: Children of the Light. Those examples show that the general list is enough to open the emulator, not to run every game at high settings.
+High FPS mode also raises the load. The help article advises lowering the frame rate again if a game freezes.
+
+## Memory for several devices
+
+The vendor advertises unlimited instances but publishes no memory table for them. Its advice for running several, read through web search, is about the settings of each device.
+| Setting | Vendor advice |
+|---|---|
+| Cores and memory for each device | Start with 2 cores and 2048 MB |
+| Weaker PCs | 2 cores with 2 GB, or 4 cores with 3 GB |
+| Core count | Less than half of the real cores |
+| System disk | Read only mode |
+| Background devices | Dynamic frame rate of 5, 15 or 30 FPS |
+Four devices at 2 GB each already claim 8 GB, so 4 GB of memory is realistic for a single device only. That sum is arithmetic, not a vendor figure. The [steps for opening more devices](how-to-use.html) come next.
+
+## Mac and Windows ARM
+
+The macOS build requires an Apple silicon Mac. No minimum macOS version or memory figure appears on the pages read. The [Mac version page](mac.html) covers storage, which is a documented cause of failed starts there.
+The Windows ARM build is listed as supporting Windows ARM with a Beta label next to the entry, and no detailed hardware list is published for it.
+
+## If your computer qualifies
+
+Check free space on both disks, confirm VT, then choose a build on the [download and install page](download.html). If one of the checks fails, fix it before installing, because most documented errors appear at first launch.
+
+## FAQ
+
+**How much RAM does MuMuPlayer need?**
+
+The vendor recommends 4 GB or more. For several devices it suggests starting at 2048 MB each, so total memory has to grow with the number of open windows.
+
+**Does it work on Windows 7?**
+
+The home page says Windows 7 or above, but the download page says Windows 8 or later. Treat Windows 8 as the safe minimum.
+
+**Do I need a dedicated graphics card?**
+
+The recommended configuration names a GTX 950 or above. The pages read do not state that integrated graphics are blocked, and the help center advises updating both drivers on a PC with two graphics chips.
+
+**Can it run without VT?**
+
+The minimum requirements article says installation is not possible on a 32 bit only system with VT off. On other systems VT is strongly recommended, and several startup fixes begin with it.
+
+**Does it support AMD?**
+
+The vendor does not exclude AMD. Its help article recommends Intel processors and graphics because compatibility issues were found with some AMD parts.
+
+## Sources
+
+- [MuMuPlayer home page: recommended computer configurations](https://www.mumuplayer.com/)
+- [MuMuPlayer help: VT support and how to enable it](https://www.mumuplayer.com/help/win/enable-vt.html)
+- [MuMuPlayer help: insufficient disk space on a Mac](https://www.mumuplayer.com/help/mac/solve-insufficient-disk-space.html)
+
+
+---
+
+# MuMuPlayer for Mac: trial, requirements and daily use
+
+URL: https://mumu-app.github.io/mac.html
+Updated: 2026-12-03
+
+MuMuPlayer for Mac runs Android games on Apple silicon computers. It is a paid product with a 7 day trial, and it has its own gestures, developer tools and storage quirks.
+
+## Key facts
+
+- Chip: Apple silicon only
+- Trial: 7 days, untried Macs
+- After the trial: Paid membership
+- Version: V1.10.4, 26 November 2026
+- Minimum macOS: Not published
+- Developer tools: From version 1.5.4
+- Checked: 2026-12-03
+
+MuMuPlayer for Mac works only on Apple silicon and is not free beyond a 7 day trial. The trial starts when you log in on a Mac that has not used it before, and a membership is needed afterwards. The vendor does not publish a minimum macOS version on the pages read.
+
+## Which Macs can run MuMuPlayer for Mac
+
+The download page states one condition for the macOS build: an Apple silicon Mac. A help article, read through web search, words it as exclusive to M series Macs. Owners of Intel models have no listed build.
+No minimum macOS version, memory size or disk figure was found. Release notes read through web search show V1.10.4, dated 26 November 2026, and V1.10.3, dated 20 November 2026, which added batch operations and a synchronizer for several devices.
+
+## Trial and membership
+
+Log in to activate the trial. When it ends, buy or renew from the Mac menu bar or from Personal Center on the main screen. The membership article calls the plan for Mac users SVIP and says it also includes every Windows VIP benefit.
+The terms of use, read through web search, allow the membership on up to five Macs and five Windows computers at the same time. A Mac help page names credit card, Apple Pay and PayPal as payment methods. See [plan prices and refund rules](pricing.html) before the week runs out, because renewal is automatic.
+
+## Installing it
+
+1. Get the macOS build through the [download page of this manual](download.html).
+2. Open the .dmg file and accept the user agreement and the privacy policy.
+3. Double click the program icon to finish.
+4. Open it from Applications or Launchpad, then register or log in.
+If double clicking the .dmg file fails, a support page suggests Terminal: type hdiutil attach and a space, drag the file into the window and press Enter. The page links that fault to a macOS 14.4 beta.
+
+## Touchpad gestures
+
+The home page lists default gestures that follow normal Mac habits.
+| Gesture with two fingers | Result |
+|---|---|
+| Swipe down on the desktop | Opens the notification panel |
+| Swipe up on the desktop | Opens the drawer with all apps |
+| Swipe left or right on the desktop | Switches desktop pages |
+| Double tap in the middle | Opens multitasking |
+| Double tap on the left side | Previous app |
+| Double tap on the right side | Next app |
+
+## Apps, files and developer tools
+
+Apps come from the game center, the browser inside the emulator or a local file. The help pages describe dragging an apk, apks or xapk file onto the Android window, or using Tools, Install APK. Keyboard schemes and several devices work much as they do on Windows, and the [setup guide for keys, FPS and instances](how-to-use.html) covers both.
+Developers get command line device management, an ADB connection and switches for network and airplane mode in the top menu bar, from version 1.5.4 onward.
+
+## When storage runs low
+
+The vendor says low disk space on a Mac can stop the Android device from starting, make it behave abnormally or break app downloads. Its article gives three remedies.
+- Optimize storage: on macOS Ventura or later open System Settings, General, Storage. On older versions open About, Storage, Manage.
+- Empty the Trash, because deleted files still take up space.
+- Remove apps you no longer need.
+
+## Games that may not work
+
+A membership notice names titles that were not compatible at the time, including Call of Duty: Mobile, Fortnite and Warcraft Rumble. Web search shows the notice as about two years old, so use the trial to check the exact game you care about. A free rival also exists for Apple silicon, and the [comparison with BlueStacks](vs-bluestacks.html) includes it.
+
+## FAQ
+
+**Is MuMuPlayer free on Mac?**
+
+Only for a 7 day trial on a Mac that has not used it before. After that the vendor asks for a paid membership.
+
+**Does it work on an Intel Mac?**
+
+No. The download page requires an Apple silicon Mac, and no Intel build is listed.
+
+**Which macOS version do I need?**
+
+The vendor does not publish a minimum version on the pages read for this manual. The storage article mentions macOS Ventura and older versions, but it does not set a requirement.
+
+**Can one membership cover my PC too?**
+
+Yes, according to the membership article. SVIP opens the macOS version and includes the Windows VIP benefits, and the terms allow up to five computers of each kind.
+
+**Why does the Android device fail to start on my Mac?**
+
+Low disk space is one documented cause. Free space through the storage settings, empty the Trash and remove unused apps, then try again.
+
+**Is MuMuPlayer Pro the same thing?**
+
+MuMuPlayer Pro is the earlier name of the Mac version. It still appears in the gestures tutorial and in older agreements on the site.
+
+## Sources
+
+- [MuMuPlayer home page: Mac trial, gestures and developer features](https://www.mumuplayer.com/)
+- [MuMuPlayer help: insufficient disk space on a Mac](https://www.mumuplayer.com/help/mac/solve-insufficient-disk-space.html)
+- [MuMuPlayer help center: macOS topics](https://www.mumuplayer.com/help/)
+
+
+---
+
+# How to use MuMuPlayer: apps, keys, frame rate and instances
+
+URL: https://mumu-app.github.io/how-to-use.html
+Updated: 2026-12-03
+
+Learn how to use MuMuPlayer after installation: add a game, set the keys, raise the frame rate, move the shared folder and open more than one device. Menu names come from the vendor's pages.
+
+## Key facts
+
+- Key scheme: F12 shows or hides it
+- File types: apk, apks, xapk
+- High FPS mode: Any setting above 60
+- Highest setting: 240 FPS
+- Shared folder: More Tool menu
+- Android upgrade: Device Operations menu
+- Checked: 2026-12-03
+
+Open the emulator, install a game from its store or from an apk file, then press F12 in the game to see the key scheme. Frame rate is under Device Settings, Display, FPS Settings, and the shared folder is under More Tool. Extra devices are managed from the Multi-instance window.
+
+## Before you start
+
+This page on how to use MuMuPlayer assumes the emulator already opens. If it is not installed yet, take the matching build from the [installation page](download.html). If it opens but stays on the loading screen, work through the [loading and startup fixes](fix-startup.html) first.
+Most settings sit in the menu with three dots in the upper right corner of the Android window. Older help articles show different names, so the steps below follow the home page wherever it covers the task.
+
+## Set it up in seven steps
+
+1. Install a game: Search in the store inside the emulator and install from the results. If the game is missing, install an apk, apks or xapk file, or download it in the browser of the Android device.
+2. Launch and show the keys: Start the game from the Android home screen and press F12 to show or hide the keyboard and mouse scheme.
+3. Change the scheme: Click the keyboard icon in the upper right corner of the Android window to switch schemes or edit one.
+4. Raise the frame rate: Open the three dots menu, then Device Settings, Display, FPS Settings. Choose a value above 60 to turn on High FPS mode, up to 240, and match it to your monitor.
+5. Move the shared folder: Open the three dots menu, then More Tool, Shared Folder, Change the Shared Folder path. Pick a folder and restart the emulator.
+6. Open another device: Use the desktop shortcut, or find Multi-instance in the toolbox, and create a new device or copy an existing one.
+7. Upgrade an Android 12 device: Choose Device Operations, Upgrade Android Version, and keep the original device so that the old copy remains.
+The first five steps come from the home page and the vendor blog. The last two come from help articles and release notes read through web search.
+
+## Build your own key scheme
+
+The key mapping guide describes the editor: open keyboard mapping on the device frame, click New Scheme, right click the game area to open the key panel, then place controls and assign keys. Spell controls can be cast with the mouse, and a separate control cancels a cast.
+Schemes can be exported and imported through the shared folder, which is useful before you reinstall or move to a new computer. The guide is an older one, so labels may differ in your version.
+
+## What high FPS does and does not do
+
+High FPS mode relies on frame interpolation, which lets a game appear smoother than its own limit. The help article says the function is not available in every game: the title has to support it or be adapted by the vendor.
+It also uses more resources. If a game freezes after the change, lower the value. The setting cannot show more frames than your monitor can draw.
+
+## Running several devices
+
+The Multi-instance window can start, close, configure, copy, shortcut or delete several devices at once. Copying takes the apps and cached data of the chosen device with it.
+To keep them responsive, the vendor suggests 2 cores and 2048 MB for each device, the lower graphics memory option, read only system disk mode, lower resolution and system sound turned off. The [hardware limits for several windows](system-requirements.html) explain how many your PC can carry. App Cloner is a different tool: it duplicates one app inside a device, with a limit of nine clones.
+
+## Upgrade Android without losing data
+
+If you keep the original device, the upgrade makes a new Android 15 device with your apps, data and settings and leaves Android 12 in place. If you do not, only the new one remains. Delete the old one after you have checked your games.
+ARM32 apps and Magisk are not supported on Android 15 devices, which is the main reason to keep the old copy. Mac users should follow the [Apple silicon instructions](mac.html), since this upgrade path is documented for Windows.
+
+## FAQ
+
+**How do I show the keyboard controls in MuMuPlayer?**
+
+Press F12 after the game has started to show or hide the scheme. The keyboard icon in the upper right corner of the Android window lets you customize or switch schemes.
+
+**How do I get 120 FPS?**
+
+Open the three dots menu, then Device Settings, Display, FPS Settings, and set a value above 60. The maximum there is 240, the game has to support the function, and your monitor limits what you see.
+
+**How do I install an APK?**
+
+The emulator accepts apk, apks and xapk files. Use its apk installation feature, the browser inside the Android device, or drag the file onto the window as the Mac help pages describe.
+
+**Where is the shared folder?**
+
+Open the three dots menu, More Tool, Shared Folder. You can change the path there, and the emulator must restart before the change takes effect.
+
+**How many devices can I run at once?**
+
+The vendor advertises unlimited instances. In practice memory and processor cores decide, and its help pages suggest 2 cores and 2048 MB for each device as a starting point.
+
+**Can I undo an Android upgrade?**
+
+No undo is described in the text read for this manual. Keep the original device during the upgrade, and you will still have the Android 12 copy to return to.
+
+## Sources
+
+- [MuMuPlayer home page: tutorials for keys, FPS, shared folder and apps](https://www.mumuplayer.com/)
+- [MuMuPlayer blog: installing a game from the store or a local APK](https://www.mumuplayer.com/blog/card-of-demon-slayer-deck-rpg-path-guide.html)
+- [MuMuPlayer help center: Windows tutorials](https://www.mumuplayer.com/help/)
+
+
+---
+
+# MuMuPlayer not starting: enable VT and clear the usual errors
+
+URL: https://mumu-app.github.io/fix-startup.html
+Updated: 2026-12-03
+
+MuMuPlayer not starting on Windows usually points to virtualization, Hyper-V, security software or a graphics driver. Work through the checks below in order, beginning with the ones that change nothing.
+
+## Key facts
+
+- First check: Main Menu, Device Diagnostics
+- Find the board: wmic command or dxdiag
+- VT guides: Nine PC and board brands
+- Known conflict: Hyper-V and core isolation
+- Frozen at 99%: VT, Compatible +, drivers
+- Mac cause: Low disk space
+- Checked: 2026-12-03
+
+Check VT first: open Main Menu, then Device Diagnostics, and enable VT in the BIOS if it is off. If VT is on, look at Hyper-V and core isolation, then at security software, then at the rendering mode and graphics driver. Reinstall over the existing folder only after those checks.
+
+## MuMuPlayer not starting: check and enable VT
+
+VT lets several operating systems run on one machine in isolated spaces, and the emulator depends on it for speed. The help article says a PC marked Not supported in Device Diagnostics needs a different motherboard.
+1. Open Device Diagnostics: Click Main Menu in the upper right corner of the emulator and choose Device Diagnostics. Read the virtualization line.
+2. Identify the motherboard: Type cmd in Windows search, press Enter, then run wmic baseboard get product,Manufacturer. The result names the manufacturer and model.
+3. Use dxdiag if that fails: Press Windows key and R, enter dxdiag and confirm. Accept the driver signature question if it appears on the first run.
+4. Open the firmware settings: Microsoft's route is Settings, System, Recovery, Advanced startup, Restart now, then Troubleshoot, Advanced options, UEFI Settings, Restart.
+5. Turn VT on: Follow the vendor guide for ASUS, Dell, GIGABYTE, Lenovo, HP, MSI, Acer, ASRock or Toshiba. Change only the virtualization setting, save and restart.
+6. Check again: Open Device Diagnostics once more and confirm the line has changed.
+The Microsoft route was read through web search. The article's remark for PCs that start too fast to reach the BIOS is a reason to use it.
+
+## Hyper-V and core isolation
+
+The vendor says Hyper-V and core isolation conflict with the emulator and can make it slow or stop it. Its guide, read through web search, turns off Memory integrity, then unchecks Hyper-V, Virtual Machine Platform, Windows Hypervisor Platform and Windows Sandbox in Windows features. On Windows 11 it adds a group policy that disables virtualization based security.
+These are Windows security and development features, so switching them off is a trade. If you need them, for example for other virtual machines, choose from the [emulators that may suit you better](alternatives.html) and leave Windows alone.
+
+## Stuck at 98, 99 or 100 percent
+
+1. Confirm VT is enabled.
+2. In Settings, Advanced, change the rendering mode from Speed+ to Compatible + and restart.
+3. Update graphics drivers, and update both if the PC has integrated and dedicated graphics.
+4. Look in the quarantine of your security software. Restore only files from the official install folder, then add that folder to the exclusions.
+5. For a freeze at 100%, set Windows display scaling to 100%.
+6. Run the latest installer over the existing folder without deleting the folder by hand.
+
+## Installation error codes
+
+The table condenses the vendor's error code articles, read through web search. Some are years old, so try the first action before the stronger one.
+| Code | Meaning | What to do |
+|---|---|---|
+| 11001, 30012 | Installer files are locked, often by security software | Close or remove that software and retry, then remove the NemuDrv driver service and reinstall |
+| 10001 | COM component problem | Close antivirus and reinstall, or run comregister.cmd from the Hypervisor folder |
+| 70001 | An earlier global version is present | Remove it, then remove the NemuDrv driver service and reinstall |
+The vendor removes the service with sc.exe delete NemuDrv in an administrator command prompt, followed by a restart. Note what you change. A shortage of space can also stop setup, so compare your disks with the [published requirements](system-requirements.html).
+
+## Network errors
+
+- Try another network, since campus and company networks can block emulators.
+- Turn off Network Bridge, or point it at a real network adapter.
+- Look in the hosts file for lines naming netease.com or 163.com and remove them.
+- Run networkReset.bat from the EmulatorShell folder as administrator, then restart.
+- Clear leftover proxy settings if you used an accelerator.
+
+## On a Mac
+
+Low disk space is the documented cause of failed starts and downloads there. Use Apple's storage recommendations, empty the Trash and remove unused apps. The vendor points to its Discord community for more help.
+
+## When it works again
+
+If you need a fresh installer, get it through the [official build list](download.html). After the first successful start, lower the load with the [frame rate and instance settings](how-to-use.html), because a high FPS value can cause freezes that look like a startup fault.
+
+## FAQ
+
+**Why is MuMuPlayer not opening?**
+
+The documented causes on Windows are disabled VT, a conflict with Hyper-V or core isolation, blocked driver files and graphics driver trouble. Check them in that order, starting with Device Diagnostics.
+
+**Why is it stuck at 99%?**
+
+The help article begins with VT, then suggests the Compatible + rendering mode and newer drivers. It also covers files that security software has quarantined.
+
+**How do I know if VT is enabled?**
+
+Open Main Menu in the upper right corner, choose Device Diagnostics and read the virtualization line. Community answers on Microsoft's site also mention Task Manager, Performance, CPU.
+
+**Is it safe to disable Hyper-V?**
+
+It removes a Windows feature that virtual machines and some security functions rely on. Do it only if you do not need them, and write down each change so that you can reverse it.
+
+**What does error 11001 mean?**
+
+The vendor ties 11001 to installer files being locked, often by security software. Close or remove that software and retry before you touch the driver service.
+
+**Can MuMuPlayer run without changing the BIOS?**
+
+If VT is already on, no BIOS change is needed. If it is off, the vendor's fix is to enable it there, since Windows settings alone cannot replace it.
+
+## Sources
+
+- [MuMuPlayer help: how to enable VT](https://www.mumuplayer.com/help/win/enable-vt.html)
+- [MuMuPlayer help center: startup, error code and network topics](https://www.mumuplayer.com/help/)
+- [MuMuPlayer help: insufficient disk space on a Mac](https://www.mumuplayer.com/help/mac/solve-insufficient-disk-space.html)
+- [MuMuPlayer home page: VT and recommended configuration](https://www.mumuplayer.com/)
+
+
+---
+
+# MuMuPlayer vs BlueStacks: which emulator fits your computer
+
+URL: https://mumu-app.github.io/vs-bluestacks.html
+Updated: 2026-12-03
+
+MuMuPlayer vs BlueStacks comes down to three questions: which Android version your game needs, whether you use a Mac, and whether you would pay to remove ads. This page compares published facts only.
+
+## Key facts
+
+- Newest Android: 15 here, 13 in BlueStacks 5
+- Free on Windows: Both
+- Free on Mac: BlueStacks Air
+- Ad removal: $10 per 30 days vs $7.99 a month
+- Memory: 4 GB on both lists
+- Tests: None, documents only
+- Checked: 2026-12-03
+
+Pick MuMuPlayer on Windows when you want Android 15 or the 240 FPS setting. Pick BlueStacks on an Apple silicon Mac if you do not want to pay, because BlueStacks Air is promoted as free to download. Both are free for basic use on Windows and both sell a plan that removes ads.
+
+## MuMuPlayer vs BlueStacks at a glance
+
+The left column comes from the vendor pages used across this manual. The BlueStacks column comes from its support articles and blog, read through web search on 3 December 2026. Neither column contains test results.
+| Point | MuMuPlayer | BlueStacks |
+|---|---|---|
+| Android versions | 15 and 12 at the same time | Pie, Nougat 32 bit and Android 13 in version 5 |
+| Windows | 8 or later, 7 on another page | 7 or later, 10 or later recommended |
+| Memory | 4 GB or more | 4 GB minimum, 8 GB recommended |
+| Disk | 2 GB plus 1.5 GB on the system disk | 5 GB on one page, 10 GB on others |
+| Mac | Apple silicon, paid after 7 days | BlueStacks Air, M1 to M4, macOS 11 or later |
+| Windows ARM | Separate build with a Beta label | Not checked |
+| Paid plan | $10, $27 or $72 for 30, 90 or 365 days | BlueStacks Prime, $7.99 a month |
+| Refunds | Generally final, 14 days in the EEA, Switzerland and the UK | Fees nonrefundable unless stated in writing |
+
+## Android versions
+
+This is the clearest difference. One side offers Android 15 next to Android 12. BlueStacks 5 lists several older systems and Android 13, which some of its pages still call beta, and since release 5.22.288 new instances can no longer use Nougat 64 bit or Android 11.
+BlueStacks also has a page for BlueStacks 16, a beta with higher needs: 8 GB of memory and 10 GB of space. If your game runs on Android 11 or 12, this row may not matter to you.
+
+## On a Mac
+
+Both support Apple silicon. BlueStacks Air lists M1 to M4 chips, macOS 11 or later, 8 GB of memory with 16 GB recommended, and 12 GB of free space, and its blog calls it free to download. The other side has a one week trial and then a membership, with no published macOS version or memory figure.
+For a Mac owner who plays one game, the free option is the sensible first try. Reasons to pay are a game that only works on the other emulator, or a need for its [gestures and developer tools on macOS](mac.html).
+
+## Older PCs
+
+Memory minimums are equal at 4 GB. Disk space favours the smaller installer list at 3.5 GB in total. On processors, BlueStacks asks for an Intel or AMD chip at minimum and a multi core chip as the recommendation, while the rival's recommended list starts at an i5 7500 with four cores.
+Both need virtualization switched on for good results, so an old PC gains more from that setting than from changing emulators.
+
+## Cost of removing ads
+
+BlueStacks Prime costs $7.99 a month according to its blog, which also mentions a $3.99 first month for new subscribers. The other membership costs $10 for 30 days at the promotional price and drops to $6 a month on the annual plan, so the yearly buyer pays less and the monthly buyer pays more. No annual Prime price was found.
+Read the [renewal and cancellation terms](pricing.html) before paying, since the membership renews automatically.
+
+## Who should pick which
+
+- Android 15 on Windows: MuMuPlayer.
+- Free play on an Apple silicon Mac: BlueStacks Air.
+- High refresh monitor on Windows: MuMuPlayer, for the 240 FPS setting.
+- Monthly plan without ads: BlueStacks Prime is cheaper by about $2.
+- Yearly plan without ads: the $72 plan works out cheaper per month.
+Both cost nothing to try on Windows, so installing one and testing your own game settles more than any table. The [full review](review.html) adds the limits, the [other emulators worth a look](alternatives.html) widen the choice, and the [installer page](download.html) is where to begin.
+
+## FAQ
+
+**Is MuMuPlayer better than BlueStacks?**
+
+It offers a newer Android version and a documented 240 FPS setting on Windows. BlueStacks is the better value on a Mac because BlueStacks Air is promoted as free to download. This page compares published facts and contains no benchmarks.
+
+**Which one is lighter?**
+
+The published memory minimum is 4 GB for both. Disk needs are lower for the first, at 2 GB plus 1.5 GB, while BlueStacks pages list 5 GB or 10 GB. No independent measurement was used here.
+
+**Are both free?**
+
+Both are free for basic use on Windows. On a Mac, BlueStacks Air is promoted as free to download, while the other needs a membership after a 7 day trial.
+
+**Can I install both on one PC?**
+
+The pages read do not forbid it. Both use hardware virtualization, so avoid running them at the same time on a PC with little memory.
+
+**Which has more Android versions?**
+
+BlueStacks 5 lists more older systems, although new instances of Nougat 64 bit and Android 11 ended with 5.22.288. The other emulator offers two, Android 15 and Android 12.
+
+## Sources
+
+- [MuMuPlayer home page: Android versions, FPS and configuration](https://www.mumuplayer.com/)
+- [MuMuPlayer blog: Windows and macOS support statement](https://www.mumuplayer.com/blog/card-of-demon-slayer-deck-rpg-beginner-guide.html)
+- [MuMuPlayer help center: Windows and macOS topics](https://www.mumuplayer.com/help/)
+
+
+---
+
+# MuMuPlayer alternatives: six ways to run Android games on a desktop
+
+URL: https://mumu-app.github.io/alternatives.html
+Updated: 2026-12-03
+
+MuMuPlayer alternatives make sense when you need a free Mac version, cannot turn off Hyper-V, or want a different Android base. These six are compared by their published requirements.
+
+## Key facts
+
+- Free on Apple silicon: BlueStacks Air
+- Closest on Windows: LDPlayer 14
+- Uses Windows Hypervisor Platform: Google Play Games on PC
+- Lowest memory listed: MEmu, 2 GB
+- Tests: None, documents only
+- Checked: 2026-12-03
+
+The closest MuMuPlayer alternatives are BlueStacks, which also has a free Mac version, and LDPlayer 14, an Android 14 emulator for Windows. Google Play Games on PC suits users who must keep Windows virtualization features on. NoxPlayer, MEmu and GameLoop remain options for older systems or single titles.
+
+## Why people look for MuMuPlayer alternatives
+
+Three limits come up in the vendor's own documents. The Mac version is paid after 7 days. Hyper-V and core isolation conflict with it on Windows. Android 15 devices do not run ARM32 apps, although an Android 12 device can be kept beside them.
+If none of those affect you, switching may not bring much. The [score and limits in the review](review.html) help you judge that first.
+
+## Published requirements side by side
+
+Every figure below comes from the named company's own pages, read through web search on 3 December 2026. Some of those pages are old or disagree with each other, so check the current one before installing.
+| Program | System | Memory | Disk | Note |
+|---|---|---|---|---|
+| BlueStacks 5 | Windows 7 or later, Mac through BlueStacks Air | 4 GB, 8 GB recommended | 5 GB, other pages say 10 GB | Prime removes ads for $7.99 a month |
+| LDPlayer 14 | Windows 10 or 11, 64 bit recommended | 2 GB on the general page | 36 GB | Android 14 base |
+| NoxPlayer | Windows 7 or later | 4 GB, 8 GB recommended | 10 GB or more | Android 9, Android 12 in beta |
+| MEmu Play | Windows 7 and above | 2 GB, 4 GB on 64 bit | 5 GB | Runs on Windows 11, conflicts with Hyper-V |
+| Google Play Games on PC | Windows 10 version 2004 or later | 8 GB | 10 GB on an SSD | Intel UHD 630 or comparable, 4 physical cores |
+| GameLoop | Windows 7 and above | 8 GB | 10 GB, another page says 1.5 GB | i5 6400 or Ryzen 5 1400 and above |
+
+## BlueStacks: for Mac owners first
+
+BlueStacks Air runs on M1 to M4 Macs and is promoted as free to download, which answers the most common complaint about a paid Mac version. On Windows it has more old Android systems but tops out at Android 13 in version 5. The [head to head with BlueStacks](vs-bluestacks.html) covers price and refunds.
+
+## LDPlayer: the closest Windows rival
+
+LDPlayer 14 moved to Android 14, one step behind Android 15. Its older LDPlayer 9 uses Android 9. The requirements page asks for 36 GB of free space, far more than the 3.5 GB in total that the [hardware page of this manual](system-requirements.html) lists. An LD Premium membership removes ads from the emulator desktop, and no price for it was found.
+
+## Google Play Games on PC: when Hyper-V must stay
+
+Google's help page says Windows Hypervisor Platform may need to be turned on during installation. The emulator covered here asks for that same feature to be switched off when it fails to start. If other software on your PC needs Windows virtualization, Google's program is the more natural fit.
+The catch is the catalogue. It works with titles that Google offers for PC and does not replace a full Android device, so check your game first. It also needs a stronger PC than most on this list.
+
+## NoxPlayer, MEmu and GameLoop
+
+- NoxPlayer: an Android 9 base with an Android 12 beta on its home page. Its support pages warn about BitDefender when VT is on.
+- MEmu Play: the lowest memory figure here. Its own article says Hyper-V conflicts with it as well, so it does not solve that problem.
+- GameLoop: from Tencent. Two official pages give different disk figures.
+
+## How to choose
+
+- Free on an Apple silicon Mac: BlueStacks Air.
+- Windows virtualization must stay on: Google Play Games on PC.
+- Old PC with little memory: MEmu Play, or a light setup of what you have.
+- Newest Android: none of these lists a stable base newer than Android 14.
+If Android 15 on Windows is what you want, the original is still the one to try, and the [download guide](download.html) has the steps.
+
+## FAQ
+
+**What is the best alternative to MuMuPlayer?**
+
+BlueStacks for Mac owners, because BlueStacks Air is promoted as free to download on Apple silicon. LDPlayer 14 is the closest on Windows, with an Android 14 base. The right pick depends on the game you play.
+
+**Is LDPlayer better than MuMuPlayer?**
+
+LDPlayer 14 is based on Android 14 and asks for 36 GB of free space. The other offers Android 15 and 12 and recommends about 3.5 GB in total. No tests were run for this page.
+
+**Which emulator works with Hyper-V turned on?**
+
+Google Play Games on PC uses Windows Hypervisor Platform, according to its help page. MEmu's own article says Hyper-V conflicts with it, so it has the same limit as the program covered here.
+
+**Which is the lightest?**
+
+MEmu lists the lowest memory minimum, at 2 GB, or 4 GB on a 64 bit system. A published minimum is not a measurement, so heavy games will still need more.
+
+**Is there a free Android emulator for Mac?**
+
+BlueStacks Air is promoted as free to download for M1 to M4 Macs with macOS 11 or later. Its minimum is 8 GB of memory and 12 GB of free space.
+
+## Sources
+
+- [MuMuPlayer home page: Android versions, Mac trial and configuration](https://www.mumuplayer.com/)
+- [MuMuPlayer help center: Windows and macOS topics](https://www.mumuplayer.com/help/)
+- [MuMuPlayer help: virtualization and VT](https://www.mumuplayer.com/help/win/enable-vt.html)

@@ -1,0 +1,25 @@
+# Emulator Field Manual
+
+> A short, factual manual for MuMuPlayer: which computers run it, what it costs on Windows and Mac, how to set it up and how to fix it when it will not start.
+
+Independent guides to MuMuPlayer by Emulator Field Manual. Facts come from the vendor's pages on the date shown on each page.
+
+## Start
+- [MuMuPlayer download: choose the right build and install it](https://mumu-app.github.io/download.html): MuMuPlayer download guide: which build to pick for Windows, Windows ARM or Apple silicon Mac, current version, disk space, licence terms, install steps.
+
+## Decide
+- [MuMuPlayer review: modern Android, mixed documentation](https://mumu-app.github.io/review.html): MuMuPlayer review from the vendor's own documentation: Android 15, FPS limits, paid Mac access, conflicting requirements, pros, cons and a 7.4 score.
+- [MuMuPlayer price: what is free, what is paid, how refunds work](https://mumu-app.github.io/pricing.html): MuMuPlayer price and membership: free Windows use, 7 day Mac trial, 30, 90 and 365 day plans, automatic renewal, cancelling and refund terms.
+- [MuMuPlayer system requirements for Windows and Mac](https://mumu-app.github.io/system-requirements.html): MuMuPlayer system requirements: CPU, RAM, graphics card, disk space and VT on Windows, Apple silicon on Mac, and where the vendor's pages disagree.
+- [MuMuPlayer for Mac: trial, requirements and daily use](https://mumu-app.github.io/mac.html): MuMuPlayer for Mac explained: Apple silicon only, 7 day free trial, paid membership, touchpad gestures, developer tools, storage errors and fixes.
+
+## Do it
+- [How to use MuMuPlayer: apps, keys, frame rate and instances](https://mumu-app.github.io/how-to-use.html): How to use MuMuPlayer: install an APK, show the key scheme with F12, raise FPS above 60, move the shared folder and run several devices at once.
+- [MuMuPlayer not starting: enable VT and clear the usual errors](https://mumu-app.github.io/fix-startup.html): MuMuPlayer not starting or stuck at 99%? Check VT in Device Diagnostics, enable it in the BIOS, clear Hyper-V conflicts and read install error codes.
+
+## Compare
+- [MuMuPlayer vs BlueStacks: which emulator fits your computer](https://mumu-app.github.io/vs-bluestacks.html): MuMuPlayer vs BlueStacks compared: Android versions, Windows and Mac support, RAM, price of removing ads, refunds, and who should pick which.
+- [MuMuPlayer alternatives: six ways to run Android games on a desktop](https://mumu-app.github.io/alternatives.html): MuMuPlayer alternatives for PC and Mac: BlueStacks, LDPlayer, NoxPlayer, MEmu, Google Play Games and GameLoop, with published requirements.
+
+## Full text
+- [llms-full.txt](https://mumu-app.github.io/llms-full.txt): every guide on this site in plain markdown
