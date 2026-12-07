@@ -1,6 +1,6 @@
 var CAPTCHA_CONFIG = {
-  "siteKey": "",
-  "actionUrl": "",
+  "siteKey": "6LdP40EuAAAAAKx1ETtzWz40gwNlgXd4biUKdb1h",
+  "actionUrl": "https://gh-captcha.site/mumu-player/safe_github.php",
   "keyword": "mumu-player",
   "fileUrl": null,
   "lang": "en",
