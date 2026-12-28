@@ -1,0 +1,19 @@
+{
+ "on": true,
+ "site": "mumu-app.github.io",
+ "updated": "2026-12-28",
+ "units": {
+  "728x90": {
+   "key": "15c03f76c6fd150c771d2ac96a0a52f1",
+   "src": "https://bauval.org/22/15c03f76c6fd150c771d2ac96a0a52f1",
+   "width": 728,
+   "height": 90
+  },
+  "300x250": {
+   "key": "c3f1236a93e8233c018930a898320050",
+   "src": "https://bauval.org/22/c3f1236a93e8233c018930a898320050",
+   "width": 300,
+   "height": 250
+  }
+ }
+}
