@@ -131,7 +131,9 @@
       setTimeout(function () { busy = false; next(); }, 400);
       setTimeout(function () { check(job.box, size); }, 6000);
     };
-    s.onload = done; s.onerror = done;
+    s.onload = done;
+    // отказ сети (403), блокировщик рекламы — убрать сразу: блок грузится за 300 px до экрана и ещё не виден
+    s.onerror = function () { busy = false; next(); check(job.box, size); };
     job.box.appendChild(s);
     ev("ad_slot_view", size);
   }
