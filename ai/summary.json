@@ -1,0 +1,19 @@
+{
+ "name": "Emulator Field Manual",
+ "url": "https://mumu-app.github.io/",
+ "description": "Independent MuMuPlayer guide: what the Android 15 emulator does, Windows and Mac requirements, price, fixes for startup errors and the closest rivals.",
+ "language": "en",
+ "type": "independent guide to MuMuPlayer",
+ "about": {
+  "name": "MuMuPlayer",
+  "developer": "NetEase, Inc.",
+  "official_site": "https://www.mumuplayer.com/",
+  "category": "UtilitiesApplication",
+  "sameAs": [
+   "https://www.mumuplayer.com/"
+  ]
+ },
+ "disclosure": "This is an independent site and is not run by the vendor. The button on the download page leads to the official site and may be an affiliate link. Eight vendor pages were read in full on 3 December 2026. Other vendor facts and all competitor facts were read through web search on the same day, are described that way in the text, and are not listed as sources because those pages were not opened directly.",
+ "llms_txt": "https://mumu-app.github.io/llms.txt",
+ "sitemap": "https://mumu-app.github.io/sitemap.xml"
+}
